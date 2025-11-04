@@ -1,0 +1,137 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f9fafb;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.card {
+    width: 370px;
+    height: 471px;
+    background: #fff;
+    margin: 0 auto;
+    margin-top: 65px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.judul {
+    text-align: center;
+    padding-top: 30px;
+    font-size: 1rem;
+}
+
+.subjudul {
+    text-align: center;
+    font-size: 1rem;
+}
+
+.parent {
+    padding-bottom: 15px;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-auth {
+    border: 1px solid #cecece;
+    border-radius: 5px;
+    padding: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    text-align: center;
+}
+
+.btn-auth1 {
+    border: 1px solid #cecece;
+    border-radius: 5px;
+    padding: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    text-align: center;
+}
+
+.btn-auth:hover{
+    background-color: #dad7d7;
+}
+
+.btn-auth1:hover{
+    background-color: #dad7d7;
+}
+
+/*garis or garis*/
+
+.or{
+    display: flex;
+    gap: 12px;
+    margin-right: 40px;
+    margin-left: 40px;
+    height: 1px;
+    margin-bottom: 20px;
+    padding-top: 15px;
+}
+.or hr{
+    flex-grow: 1;
+    color: #cecece;
+}
+
+input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #cecece;
+}
+
+.emal {
+    display: flex;
+    flex-direction: column;
+    padding-top: 5px;
+    padding-right:40px;
+    padding-left: 40px;
+    font-size: 15px;
+}
+
+.password {
+    display: flex;
+    flex-direction: column;
+    padding-top: 15px;
+    padding-right:40px;
+    padding-left: 40px;
+    font-size: 15px;
+}
+
+.forgot {
+    display: flex;
+    justify-content: space-between;
+}
+
+.remember {
+    display: flex;
+    flex-direction: row;
+    padding-top: 15px;
+    padding-right:40px;
+    padding-left: 40px;
+    font-size: 15px;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+
+.button{
+    align-items: center;
+    padding: 10px;
+    width: 80%;
+    margin-right: 30px;
+    margin-left: 39px;
+    background-color: #006bfb;
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+.button:hover {
+    background-color: #248cd2;
+}
